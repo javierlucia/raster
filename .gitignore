@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+# Carpeta de trabajo de diseño (referencias, capturas, cachés): no se versiona
+.impeccable/
+
+.vercel
